@@ -10,6 +10,7 @@
     )}
     text="Welcome"
     time="16:23"
-    actionBar={<Icon name="volumeHigh" />}
+    actionBar={<Icon name="volumeHigh" className="u-marginBottomSmall" />}
+    actionBarClassName="u-positionVerticalCenter u-marginTopNone"
   />
 </div>;
